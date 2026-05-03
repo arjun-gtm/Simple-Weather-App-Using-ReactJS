@@ -19,7 +19,10 @@ const Weather = () => {
       }
     };
 
-    if (cityname) fetchWeather();
+    if (!cityname) alert("Enter the city name");
+
+    fetchWeather()
+
   }, [cityname]);
 
   const iconUrl = weatherdata.weather
